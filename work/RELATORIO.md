@@ -28,3 +28,7 @@ Base: backup de 20/11/2026. Cópia corrigida: work/site (só index-B-Eix5hJ.js, 
 8) (25/11) v5: Caixa — desconto por item (serviço/produto), ao lado do acréscimo que já existia (botão ↗ da linha): campo "Desconto R$ ou %"
    + motivo. O preço do item passa a ser base + acréscimo − desconto, e a comissão já sai sobre esse valor (testado: 85 −20% = 68; comissão 60% = R$ 40,80).
    Aparece também no detalhe da venda. NÃO feito ainda: profissional por item no caixa (exige dividir a venda por profissional; ver proposta).
+
+9) (02/12) v7: Prontuário — o texto só era gravado ao tocar em "Adicionar ao prontuário"; tocar no "Salvar" grande da ficha descartava o texto digitado sem aviso.
+   Agora: aviso vermelho "Este texto ainda NÃO foi salvo", botão destacado e o "Salvar" grande passa a adicionar o texto (e avisa para tocar de novo no restante).
+   Dados (leitura): 110 registros de prontuário desde 08/10, todos por "Gestão Lu Wolcher"; nenhuma profissional (6 contas) nem recepção gravou; servidor sem erros em 01/12 (33 POST clients = 200).
