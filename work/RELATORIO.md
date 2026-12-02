@@ -32,3 +32,9 @@ Base: backup de 20/11/2026. Cópia corrigida: work/site (só index-B-Eix5hJ.js, 
 9) (02/12) v7: Prontuário — o texto só era gravado ao tocar em "Adicionar ao prontuário"; tocar no "Salvar" grande da ficha descartava o texto digitado sem aviso.
    Agora: aviso vermelho "Este texto ainda NÃO foi salvo", botão destacado e o "Salvar" grande passa a adicionar o texto (e avisa para tocar de novo no restante).
    Dados (leitura): 110 registros de prontuário desde 08/10, todos por "Gestão Lu Wolcher"; nenhuma profissional (6 contas) nem recepção gravou; servidor sem erros em 01/12 (33 POST clients = 200).
+
+10) (02/12) v8 — blindagem da ficha (cadastro, observações, anamnese, prontuário): (a) avisos de erro ficam 12 s na tela (antes 2,8 s);
+    (b) clique fora da ficha não fecha mais; sair com alterações não salvas (ou texto de prontuário não adicionado) pede confirmação;
+    (c) gravação da ficha busca a versão atual no servidor e PRESERVA registros de prontuário feitos em outro aparelho (antes sobrescrevia com cópia velha);
+    (d) após gravar, confere a resposta do servidor e avisa em vermelho se um registro não foi confirmado.
+    Testes (Playwright + Supabase simulado): work/tools/h12.js e h14.js — falha do servidor, clique fora, sair sem salvar, mescla com outro aparelho, servidor não confirma.
