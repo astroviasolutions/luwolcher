@@ -38,3 +38,9 @@ Base: backup de 20/11/2026. Cópia corrigida: work/site (só index-B-Eix5hJ.js, 
     (c) gravação da ficha busca a versão atual no servidor e PRESERVA registros de prontuário feitos em outro aparelho (antes sobrescrevia com cópia velha);
     (d) após gravar, confere a resposta do servidor e avisa em vermelho se um registro não foi confirmado.
     Testes (Playwright + Supabase simulado): work/tools/h12.js e h14.js — falha do servidor, clique fora, sair sem salvar, mescla com outro aparelho, servidor não confirma.
+
+11) (02/12) v9 — Termo geral de consentimento atualizado conforme PDF da cliente (termo_geral_consentimento_lu_wolcher.pdf): 10 seções (identificação, procedimento,
+    rastreabilidade com validade e quantidade, ciência, riscos, sinais de alerta, cuidados, resultados, autorização, assinaturas), PDF de 2 páginas com o mesmo layout.
+    Campos novos: telefone, região tratada, profissional responsável + registro profissional (guardado por profissional), validade e quantidade do produto.
+    Texto editável (seções 4 a 9). Termos já assinados não mudam. Nome do arquivo segue "Termo de consentimento - Nome - data.pdf".
+    Amostra: work/AMOSTRA-termo-geral-novo-dados-ficticios.pdf. Teste: work/tools/h15.js.

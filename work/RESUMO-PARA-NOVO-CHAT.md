@@ -11,7 +11,7 @@
 ## Já feito (em work/site; ver RELATORIO.md)
 1 logo (mark/mark-light/icon) · 2 agendamento bloqueia cliente sem WhatsApp · 3 termo: botão sob a assinatura, PDF comprimido (3,4 MB→~100 KB),
 renova sessão/retenta upload, modal não fecha ao clicar fora, CSS corrige modal aninhado · 4 migração das 54 fichas em `work/sql/04_fichas_formato_antigo.sql` (NÃO aplicada)
-· 5 caixa: desconto por item (R$ ou %) com comissão sobre o valor com desconto · 6 relatório de comissões: coluna Base mostra o valor pago (85 com 20% => 68) · 7 prontuário: texto digitado não é mais descartado ao tocar em Salvar (v7) · 8 blindagem da ficha: erros visíveis 12 s, não fecha ao clicar fora, confirma antes de sair sem salvar, mescla prontuário com o servidor e confere a gravação (v8).
+· 5 caixa: desconto por item (R$ ou %) com comissão sobre o valor com desconto · 6 relatório de comissões: coluna Base mostra o valor pago (85 com 20% => 68) · 7 prontuário: texto digitado não é mais descartado ao tocar em Salvar (v7) · 8 blindagem da ficha: erros visíveis 12 s, não fecha ao clicar fora, confirma antes de sair sem salvar, mescla prontuário com o servidor e confere a gravação (v8) · 9 termo geral de consentimento novo (v9).
 Produção em 25/11: conferir qual deploy está ativo (a v4 pode não ter sido a subida).
 
 ## Pedido aprovado, AINDA NÃO FEITO: profissional por item no caixa
