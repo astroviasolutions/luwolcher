@@ -44,3 +44,10 @@ Base: backup de 20/11/2026. Cópia corrigida: work/site (só index-B-Eix5hJ.js, 
     Campos novos: telefone, região tratada, profissional responsável + registro profissional (guardado por profissional), validade e quantidade do produto.
     Texto editável (seções 4 a 9). Termos já assinados não mudam. Nome do arquivo segue "Termo de consentimento - Nome - data.pdf".
     Amostra: work/AMOSTRA-termo-geral-novo-dados-ficticios.pdf. Teste: work/tools/h15.js.
+
+12) (28/12) v10 — Mensagens de WhatsApp (cuidados, confirmação, lembrete) indo para a cliente errada. Causas encontradas no código:
+    (a) o telefone gravado no AGENDAMENTO tinha prioridade sobre o da FICHA (Am: u=n||t?.phone; botões Pedir confirmação/Lembrar usavam o.clientPhone);
+    (b) sem número válido o link virava wa.me/?text=... (WhatsApp abre a lista de contatos, fácil escolher errado);
+    (c) agendar digitando um nome com WhatsApp que já pertence a outra ficha só mostrava uma dica discreta.
+    Correções: ficha primeiro; mostra "Vai para: nome · número" e alerta se nome/telefone não batem; número inválido => wa.me/0 (falha visível) e botão some;
+    agendamento com WhatsApp de outra ficha pede confirmação. NÃO verificado nos dados reais (conector Supabase apontando para outro projeto em 28/12).
