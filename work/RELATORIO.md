@@ -51,3 +51,8 @@ Base: backup de 20/11/2026. Cópia corrigida: work/site (só index-B-Eix5hJ.js, 
     (c) agendar digitando um nome com WhatsApp que já pertence a outra ficha só mostrava uma dica discreta.
     Correções: ficha primeiro; mostra "Vai para: nome · número" e alerta se nome/telefone não batem; número inválido => wa.me/0 (falha visível) e botão some;
     agendamento com WhatsApp de outra ficha pede confirmação. NÃO verificado nos dados reais (conector Supabase apontando para outro projeto em 28/12).
+
+13) (29/12) v11 — Comissões: botões "Bônus" e "Desconto" ao lado de Pagar/Adiantamento. Bônus soma e desconto abate do "a pagar" (comissão + bônus − desconto − pago);
+    ficam registrados na tabela payouts com a observação iniciada por "Bônus"/"Desconto" (SEM alterar o banco) e não contam como "pago". Pagar com bônus/desconto registra o valor líquido
+    e não marca as vendas individuais como pagas. Aparece na tabela, no extrato, na mensagem "Enviar" e na tela da própria profissional.
+    Teste: work/tools/h17.js (bônus 100, desconto 20: a pagar 40,80 -> 140,80 -> 120,80; Pagar 120,80 -> 0).
