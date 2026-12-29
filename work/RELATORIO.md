@@ -56,3 +56,7 @@ Base: backup de 20/11/2026. Cópia corrigida: work/site (só index-B-Eix5hJ.js, 
     ficam registrados na tabela payouts com a observação iniciada por "Bônus"/"Desconto" (SEM alterar o banco) e não contam como "pago". Pagar com bônus/desconto registra o valor líquido
     e não marca as vendas individuais como pagas. Aparece na tabela, no extrato, na mensagem "Enviar" e na tela da própria profissional.
     Teste: work/tools/h17.js (bônus 100, desconto 20: a pagar 40,80 -> 140,80 -> 120,80; Pagar 120,80 -> 0).
+
+14) (29/12) v12 — Bônus e desconto das profissionais entram nos relatórios de lucro: Financeiro (card Comissões e Lucro líquido), Relatórios (margem da casa em tela) e PDF gerencial
+    (linha "Bônus pagos"/"Descontos", "Comissões e bônus" e "Lucro estimado"). Conta: comissão + bônus − desconto, pela data do lançamento.
+    Teste (bônus 100, desconto 20, comissão 40,80, receita 68): Comissões R$ 120,80 e lucro -R$ 52,80 nas três telas. Testes: work/tools/h19.js, h20.js.
